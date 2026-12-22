@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Build-Anything — Autonome Multi-Agent-Entwicklungsplattform</title>
+  <meta name="description" content="Showcase des Build-Anything-Dashboards: orchestrierte KI-Agenten, isolierte Worktrees, Cross-Model-Review-Gate und 2-Stufen-Auto-Test.">
+  <meta name="theme-color" content="#0b1220">
+  <meta property="og:title" content="Build-Anything — Autonomous Multi-Agent Engineering Platform">
+  <meta property="og:description" content="How a single developer ships production software around the clock with orchestrated AI agents.">
+  <meta property="og:image" content="assets/cockpit.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b1220'/%3E%3Cpath d='M9 22V10h7a4 4 0 0 1 0 8H9m7 0 6 4' stroke='%23f5c542' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top"><span class="brand-mark">BA</span> Build-Anything</a>
+      <nav class="nav" aria-label="Navigation">
+        <a href="#architektur" data-i18n="nav.arch">Architektur</a>
+        <a href="#kreislauf" data-i18n="nav.loop">Regelkreis</a>
+        <a href="#screenshots" data-i18n="nav.shots">Screenshots</a>
+      </nav>
+      <div class="lang" role="group" aria-label="Sprache / Language">
+        <button type="button" data-lang="de" aria-pressed="true">DE</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow" data-i18n="hero.eyebrow">Engineering-Showcase · Dashboard &amp; Orchestrierung</p>
+        <h1 data-i18n="hero.title">Build-Anything <span class="dash">—</span> <em>Autonome Multi-Agent-Entwicklungsplattform</em></h1>
+        <p class="lead" data-i18n="hero.lead">Wie ein einzelner Entwickler mit orchestrierten KI-Agenten rund um die Uhr produktionsreife Software baut: geplant, parallel gebaut, unabhängig geprüft, automatisch getestet und ausgeliefert — gesteuert aus einem einzigen Dashboard.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#architektur" data-i18n="hero.cta1">Architektur ansehen</a>
+          <a class="btn" href="#screenshots" data-i18n="hero.cta2">Screenshots</a>
+          <a class="btn btn-ghost" href="https://oisela.github.io/brainfog/" target="_blank" rel="noopener" data-i18n="hero.cta3">Brain-Fog-Showcase ↗</a>
+        </div>
+
+        <ul class="kpis">
+          <li><strong>&gt;100</strong><span data-i18n="kpi.1">PRs in 24 h</span></li>
+          <li><strong>Cross-Model</strong><span data-i18n="kpi.2">Review-Gate vor jedem Merge</span></li>
+          <li><strong>24/7</strong><span data-i18n="kpi.3">Cloud- &amp; PC-Mains parallel</span></li>
+          <li><strong data-i18n="kpi.4s">2-Stufen</strong><span data-i18n="kpi.4">Auto-Test in isolierten Git-Worktrees</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ARCHITEKTUR-KARTEN -->
+    <section id="architektur" class="section">
+      <div class="wrap">
+        <p class="eyebrow" data-i18n="arch.eyebrow">Was dahintersteckt</p>
+        <h2 data-i18n="arch.title">Engineering-Architektur</h2>
+        <p class="section-lead" data-i18n="arch.lead">Build-Anything ist kein einzelner Chat mit einer KI, sondern ein System aus spezialisierten Agenten mit klaren Rollen, harten Qualitäts-Gates und Selbstüberwachung.</p>
+
+        <div class="cards">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">◈</div>
+            <h3 data-i18n="c1.t">Multi-Agent-Orchestrierung</h3>
+            <p data-i18n="c1.p">Hierarchie aus einer <strong>Chef-Main</strong>, beliebig vielen <strong>Sub-Mains</strong>, isolierten <strong>Build-Agenten</strong> und unabhängigen <strong>Prüfern</strong>. Jede Rolle hat ein eigenes, versioniertes Regelwerk und klar abgegrenzte Rechte.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">⑂</div>
+            <h3 data-i18n="c2.t">Isolierte Worktrees &amp; Build-Slots</h3>
+            <p data-i18n="c2.p">Jeder Bauauftrag läuft in einem eigenen Git-Worktree mit eigenem Build-Slot — parallele Builds ohne Datei- oder Target-Konflikte. Ressourcen und Plattenplatz werden automatisch bereinigt.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">⚖</div>
+            <h3 data-i18n="c3.t">Cross-Model-Prüfer-Gate</h3>
+            <p data-i18n="c3.p">Jeder PR wird von einer <strong>unabhängigen Modellfamilie</strong> gegen strenge Kriterien geprüft: <code>MERGEN</code> oder <code>NACHBESSERN</code>. Kein Self-Merge — Auto-Merge erst bei grüner CI und passendem Prüfer-SHA.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">✓✓</div>
+            <h3 data-i18n="c4.t">2-Stufen-Auto-Test</h3>
+            <p data-i18n="c4.p"><strong>Stufe 1:</strong> WebDriver/Headless — UI-Geometrie, Interaktionen, Latenz- und Regressions-Checks. <strong>Stufe 2:</strong> das echte, signierte Release-Artefakt wird gestartet und durchgeprüft.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">♻</div>
+            <h3 data-i18n="c5.t">Self-Healing Watchdog</h3>
+            <p data-i18n="c5.p">Erkennt hängende Spuren und Agenten, rotiert Sitzungen nach 8 h mit sauberer Übergabe (ohne Kontext-Komprimierung) und schaltet bei Limits automatisch auf freie Kontingente um.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">◔</div>
+            <h3 data-i18n="c6.t">Multi-Provider Guthaben- &amp; Reserve-Steuerung</h3>
+            <p data-i18n="c6.p">Überwacht 5-h- und Wochen-Kontingente mehrerer KI-Anbieter, priorisiert bald ablaufende Kontingente und schützt konfigurierbare Reserven — damit kein bezahltes Kontingent ungenutzt verfällt.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- REGELKREIS SVG -->
+    <section id="kreislauf" class="section section-alt">
+      <div class="wrap">
+        <p class="eyebrow" data-i18n="loop.eyebrow">Geschlossener Regelkreis</p>
+        <h2 data-i18n="loop.title">Vom Auftrag bis zum getesteten Release</h2>
+        <p class="section-lead" data-i18n="loop.lead">Jeder Schritt ist automatisiert und überwacht. Befunde aus Test und Watchdog fließen als neue Aufträge zurück in die Steuerung.</p>
+
+        <figure class="diagram">
+          <svg viewBox="0 0 1180 430" role="img" aria-labelledby="svg-title" xmlns="http://www.w3.org/2000/svg">
+            <title id="svg-title">Build-Anything Regelkreis</title>
+            <defs>
+              <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+                <path d="M0 0 L10 5 L0 10 z" fill="#f5c542"/>
+              </marker>
+              <marker id="arrb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+                <path d="M0 0 L10 5 L0 10 z" fill="#7ab8f5"/>
+              </marker>
+              <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#16223a"/><stop offset="1" stop-color="#111b30"/>
+              </linearGradient>
+            </defs>
+
+            <!-- nodes -->
+            <g class="node">
+              <rect x="10" y="80" width="165" height="150" rx="14" fill="url(#g1)" stroke="#32466e"/>
+              <text x="92" y="112" class="n-step">01</text>
+              <text x="92" y="142" class="n-title" data-i18n="svg.n1">Steuerung</text>
+              <text x="92" y="168" class="n-sub" data-i18n="svg.n1a">Dashboard</text>
+              <text x="92" y="190" class="n-sub" data-i18n="svg.n1b">Koordinator</text>
+            </g>
+            <g class="node">
+              <rect x="205" y="80" width="165" height="150" rx="14" fill="url(#g1)" stroke="#32466e"/>
+              <text x="287" y="112" class="n-step">02</text>
+              <text x="287" y="142" class="n-title" data-i18n="svg.n2">Chef- &amp; Sub-Mains</text>
+              <text x="287" y="168" class="n-sub" data-i18n="svg.n2a">Cloud &amp; PC</text>
+              <text x="287" y="190" class="n-sub" data-i18n="svg.n2b">planen · zerlegen</text>
+            </g>
+            <g class="node">
+              <rect x="400" y="80" width="175" height="150" rx="14" fill="url(#g1)" stroke="#32466e"/>
+              <text x="487" y="112" class="n-step">03</text>
+              <text x="487" y="142" class="n-title" data-i18n="svg.n3">Worktree-Bauer</text>
+              <rect x="420" y="160" width="40" height="22" rx="5" fill="#0b1220" stroke="#6ee7b7"/>
+              <rect x="467" y="160" width="40" height="22" rx="5" fill="#0b1220" stroke="#6ee7b7"/>
+              <rect x="514" y="160" width="40" height="22" rx="5" fill="#0b1220" stroke="#6ee7b7"/>
+              <text x="487" y="207" class="n-sub" data-i18n="svg.n3a">parallel · isoliert</text>
+            </g>
+            <g class="node">
+              <rect x="605" y="80" width="175" height="150" rx="14" fill="url(#g1)" stroke="#f5c542" stroke-opacity=".7"/>
+              <text x="692" y="112" class="n-step">04</text>
+              <text x="692" y="142" class="n-title" data-i18n="svg.n4">Cross-Model-Prüfer</text>
+              <text x="692" y="168" class="n-sub" data-i18n="svg.n4a">+ CI-Gate</text>
+              <text x="692" y="190" class="n-mono" data-i18n="svg.n4b">MERGEN | NACHBESSERN</text>
+            </g>
+            <g class="node">
+              <rect x="810" y="80" width="165" height="150" rx="14" fill="url(#g1)" stroke="#32466e"/>
+              <text x="892" y="112" class="n-step">05</text>
+              <text x="892" y="142" class="n-title">Auto-Merge</text>
+              <text x="892" y="168" class="n-sub" data-i18n="svg.n5a">grüne CI</text>
+              <text x="892" y="190" class="n-sub" data-i18n="svg.n5b">+ Prüfer-SHA-Match</text>
+            </g>
+            <g class="node">
+              <rect x="1005" y="80" width="165" height="150" rx="14" fill="url(#g1)" stroke="#32466e"/>
+              <text x="1087" y="112" class="n-step">06</text>
+              <text x="1087" y="142" class="n-title" data-i18n="svg.n6">Auto-Test</text>
+              <text x="1087" y="168" class="n-sub" data-i18n="svg.n6a">Stufe 1 + 2</text>
+              <text x="1087" y="190" class="n-sub">&amp; Watchdog</text>
+            </g>
+
+            <!-- forward arrows -->
+            <path d="M175 155 H203" stroke="#f5c542" stroke-width="2" marker-end="url(#arr)"/>
+            <path d="M370 155 H398" stroke="#f5c542" stroke-width="2" marker-end="url(#arr)"/>
+            <path d="M575 155 H603" stroke="#f5c542" stroke-width="2" marker-end="url(#arr)"/>
+            <path d="M780 155 H808" stroke="#f5c542" stroke-width="2" marker-end="url(#arr)"/>
+            <path d="M975 155 H1003" stroke="#f5c542" stroke-width="2" marker-end="url(#arr)"/>
+
+            <!-- rework loop prüfer -> bauer -->
+            <path d="M692 80 C692 30 487 30 487 78" stroke="#f6b26b" stroke-width="2" fill="none" stroke-dasharray="6 5" marker-end="url(#arr)"/>
+            <text x="590" y="36" class="n-loop" data-i18n="svg.rework">NACHBESSERN → zurück an Bauer</text>
+
+            <!-- feedback loop test -> steuerung -->
+            <path d="M1087 230 V330 H92 V232" stroke="#7ab8f5" stroke-width="2" fill="none" marker-end="url(#arrb)"/>
+            <rect x="380" y="312" width="420" height="36" rx="18" fill="#0b1220" stroke="#7ab8f5" stroke-opacity=".6"/>
+            <text x="590" y="335" class="n-fb" data-i18n="svg.feedback">Befunde, Alarme &amp; Übergaben → neue Aufträge</text>
+
+            <!-- guthaben bar -->
+            <rect x="10" y="372" width="1160" height="44" rx="10" fill="rgba(245,197,66,.08)" stroke="rgba(245,197,66,.34)"/>
+            <text x="590" y="399" class="n-quota" data-i18n="svg.quota">Querschnitt: Guthaben- &amp; Reserve-Steuerung über alle KI-Anbieter · Session-Rotation nach 8 h</text>
+          </svg>
+          <figcaption data-i18n="loop.cap">Abb. 1 — Der geschlossene Regelkreis: Steuerung → Mains → isolierte Bauer → Cross-Model-Prüfer &amp; CI → Auto-Merge → Auto-Test &amp; Watchdog → zurück zur Steuerung.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- SCREENSHOTS -->
+    <section id="screenshots" class="section">
+      <div class="wrap">
+        <p class="eyebrow" data-i18n="shots.eyebrow">Echte Ansichten</p>
+        <h2 data-i18n="shots.title">Das Dashboard im Betrieb</h2>
+        <p class="section-lead" data-i18n="shots.lead">Originale Aufnahmen des laufenden Dashboards (anonymisiert). Zum Vergrößern anklicken.</p>
+
+        <div class="gallery">
+          <figure class="shot">
+            <button type="button" class="shot-btn" data-index="0"><img src="assets/cockpit.png" alt="Cockpit des Build-Anything-Dashboards" loading="lazy" width="1440" height="900"></button>
+            <figcaption><strong data-i18n="s1.t">Cockpit</strong><span data-i18n="s1.p">Steuerzentrale: laufende Mains (PC &amp; Cloud), Bau-Spuren, Plattenstand, echte Alarme und Live-Guthaben aller Anbieter auf einen Blick.</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" class="shot-btn" data-index="1"><img src="assets/mains.png" alt="Mains und Multi-Agent-Steuerung" loading="lazy" width="1440" height="900"></button>
+            <figcaption><strong data-i18n="s2.t">Mains &amp; Multi-Agent-Steuerung</strong><span data-i18n="s2.p">Chef- und Sub-Mains mit Rolle, Modell und Takt; Sofort-Stopp, Neustart und Ablösen; darunter die parallelen Bau-Spuren mit Live-Log.</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" class="shot-btn" data-index="2"><img src="assets/ablauf.png" alt="Ablauf von Idee bis Release" loading="lazy" width="1440" height="900"></button>
+            <figcaption><strong data-i18n="s3.t">Ablauf &amp; Rollen</strong><span data-i18n="s3.p">Der gesamte Prozess in sechs Phasen — von der Idee über Bauen &amp; Prüfen, Code-Audit und Auto-Test bis zum Release — samt Rollen-Regelwerk jeder KI.</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" class="shot-btn" data-index="3"><img src="assets/guthaben.png" alt="Guthaben- und Modellsteuerung" loading="lazy" width="1440" height="900"></button>
+            <figcaption><strong data-i18n="s4.t">Guthaben &amp; Modell-Steuerung</strong><span data-i18n="s4.p">Wochen- und 5-h-Kontingente gegen eine Ideallinie: „hinterher“, „im Takt“ oder „Verfall droht“ — inklusive CI-Minuten-Budget und Reserve-Schutz.</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p data-i18n="footer.p">Build-Anything ist die private Entwicklungsplattform hinter <strong>Brain Fog</strong>. Diese Seite ist ein eigenständiger, statischer Showcase — ohne Quellcode, ohne Tracker.</p>
+      <p class="footer-links">
+        <a href="https://oisela.github.io/brainfog/" target="_blank" rel="noopener">Brain Fog ↗</a>
+        <a href="https://github.com/Oisela" target="_blank" rel="noopener">github.com/Oisela ↗</a>
+      </p>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" aria-label="Screenshot">
+    <button type="button" class="lb-close" aria-label="Schließen">×</button>
+    <button type="button" class="lb-nav lb-prev" aria-label="Zurück">‹</button>
+    <figure>
+      <img alt="">
+      <figcaption></figcaption>
+    </figure>
+    <button type="button" class="lb-nav lb-next" aria-label="Weiter">›</button>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
